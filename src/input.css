@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@source "../public/**/*.html";
+
+/* Fuentes autoalojadas (sin Google Fonts: mejor para RGPD y rendimiento) */
+@font-face { font-family: "Cormorant Garamond"; font-weight: 400; font-style: normal; font-display: swap; src: url("../fonts/cormorant-garamond-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-weight: 400; font-style: italic; font-display: swap; src: url("../fonts/cormorant-garamond-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-weight: 500; font-style: normal; font-display: swap; src: url("../fonts/cormorant-garamond-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Barlow"; font-weight: 400; font-style: normal; font-display: swap; src: url("../fonts/barlow-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Barlow"; font-weight: 500; font-style: normal; font-display: swap; src: url("../fonts/barlow-latin-500-normal.woff2") format("woff2"); }
+
+@theme {
+  /* Paleta heredada de la web antigua de MINOS */
+  --color-ink: #1f1f1f;
+  --color-ink-2: #2a2a2a;
+  --color-teal: #86c9cf;
+  --color-teal-deep: #5e8e92;
+  --color-paper: #e9e7e1;
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Barlow", system-ui, sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-ink text-paper font-sans antialiased; }
+  ::selection { @apply bg-teal text-ink; }
+}
+
+@layer components {
+  .eyebrow { @apply font-sans text-xs font-medium uppercase tracking-[0.3em]; }
+  .btn { @apply inline-block border-[3px] px-10 py-3 font-sans text-sm font-medium uppercase tracking-[0.2em] transition-colors; }
+}
