@@ -1,0 +1,5 @@
+# Redirige todas las visitas por http:// a https:// (método indicado por Dondominio)
+RewriteEngine On
+RewriteBase /
+RewriteCond %{SERVER_PORT} 80
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
