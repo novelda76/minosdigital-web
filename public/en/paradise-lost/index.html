@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paradise Lost — Animation test · MINOS Digital</title>
+  <!-- Screening page for co-producers: kept out of the menu and search engines -->
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="alternate" hreflang="es" href="https://www.minosdigital.com/paradise-lost/">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#1f1f1f">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="flex min-h-svh flex-col">
+
+  <header class="bg-ink">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between gap-6 px-6 py-4">
+      <a href="/en/" class="flex items-center gap-3 text-paper">
+        <img src="/img/logo-minos.svg" alt="" class="h-7 w-7 invert">
+        <span class="eyebrow">MINOS Digital</span>
+      </a>
+      <ul class="flex items-center gap-6 eyebrow text-paper/70">
+        <li><a class="hover:text-teal" href="#contact">Contact</a></li>
+        <li><a class="text-teal hover:text-paper" href="/paradise-lost/" hreflang="es" lang="es">ES</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="flex flex-1 flex-col">
+
+    <section class="mx-auto w-full max-w-6xl px-6 pt-6 pb-12 sm:pt-10">
+      <p class="eyebrow text-teal">Animation test · In development</p>
+      <h1 class="mt-3 font-serif text-5xl leading-none sm:text-6xl">Paradise Lost</h1>
+
+      <!-- To change the video (e.g. for the teaser): replace the file in /video/ and the poster in /img/ keeping the names, or change the paths here and in the Spanish version -->
+      <video class="mt-8 aspect-video w-full bg-black" controls playsinline preload="metadata" poster="/img/animation-test-poster.jpg">
+        <source src="/video/paradise-lost-animation-test.mp4" type="video/mp4">
+        Your browser cannot play this video. <a class="underline" href="/video/paradise-lost-animation-test.mp4">Download it here</a>.
+      </video>
+
+      <div class="mt-8 grid gap-6 md:grid-cols-[2fr_1fr] md:gap-12">
+        <p class="font-serif text-xl leading-snug text-paper/90 sm:text-2xl">
+          A 2D animated feature for adult audiences, based on Pablo Auladell’s graphic novel <em>El paraíso perdido</em> (Spain’s National Comics Award 2016), from John Milton’s epic poem.
+        </p>
+        <p class="text-paper/70">
+          2D digital animation, frame by frame, redrawn with graphite brushes to keep Auladell’s line. Made by hand, without generative AI.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" class="mt-auto bg-teal text-ink">
+      <div class="mx-auto flex max-w-6xl flex-col items-start gap-5 px-6 py-8 md:flex-row md:items-center md:justify-between">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 class="mt-2 font-serif text-3xl sm:text-4xl">Xavier Sánchez · Executive Producer</h2>
+          <p class="mt-2 text-ink/75">+34 654 48 66 02</p>
+        </div>
+        <a href="mailto:jsanchez@minosdigital.com" class="btn shrink-0 border-ink px-6 hover:bg-ink hover:text-teal sm:px-10">jsanchez@minosdigital.com</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-ink">
+    <div class="mx-auto flex max-w-6xl flex-col gap-1 px-6 py-4 text-sm text-paper/45 sm:flex-row sm:justify-between">
+      <p>© 2026 MINOS Digital SL · Barcelona</p>
+      <p>Illustrations © Pablo Auladell</p>
+    </div>
+  </footer>
+
+</body>
+</html>
